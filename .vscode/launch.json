@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "com.example.Main",
+            "projectName": "geometry-drawer"
+        },
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            "mainClass": "com.example.Main",
+            "vmArgs": "--module-path \"C:/javafx-sdk-17.0.17/lib\" --add-modules javafx.controls,javafx.fxml",
+            "projectName": "Zad2"
+        }
+    ]
+}
